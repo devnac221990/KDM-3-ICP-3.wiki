@@ -78,5 +78,5 @@ Entailment refers to a word which has the same implied meaning with respect to t
 
 ![Alt text](https://github.com/devnac221990/KDM-3-ICP-3/blob/main/Screenshots/Task%202.3.JPG?raw=true)
 
-
+##Video Link: https://github.com/devnac221990/KDM-3-ICP-3/blob/main/Video/ICP%203.mkv
 
