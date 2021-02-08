@@ -60,7 +60,7 @@ For the same example country, the hypernym would be a political_unit
 
 c) Meronyms 
 
-Meronyms refer to the part of a specific thing. Example hand is a part of arm 
+Meronyms refer to the part of a specific thing. Example the body has various parts so in the example we can see the result depicts various parts of the human body
 
 ![Alt text](https://github.com/devnac221990/KDM-3-ICP-3/blob/main/Screenshots/Task%202.3.JPG?raw=true)
 
@@ -68,10 +68,13 @@ Meronyms refer to the part of a specific thing. Example hand is a part of arm
 
 d) Holonyms
 
+The Holonyms refers to the whole object, not a part of it, for example, the hand is a part of the arm.
+
 ![Alt text](https://github.com/devnac221990/KDM-3-ICP-3/blob/main/Screenshots/Hand%20example%20holonym.JPG?raw=true)
 
 e) Entailments
 
+Entailment refers to a word which has the same implied meaning with respect to the input word.
 
 ![Alt text](https://github.com/devnac221990/KDM-3-ICP-3/blob/main/Screenshots/Task%202.3.JPG?raw=true)
 
